@@ -1,0 +1,45 @@
+{
+ "note": "Midday lookalike slot: YouTube/TikTok/Instagram all at 12:30 UK time on the given date. Captions in captions_look.json (keys yt/tt/ig/title/url). Schedule in this order; skip items already in Buffer.",
+ "queue": [
+  {
+   "key": "famous-lookalikes-ep6",
+   "date": "2026-12-14"
+  },
+  {
+   "key": "famous-lookalikes-ep7",
+   "date": "2026-12-15"
+  },
+  {
+   "key": "famous-lookalikes-ep8",
+   "date": "2026-12-16"
+  },
+  {
+   "key": "famous-lookalikes-ep2-v2",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "famous-lookalikes-ep3-v2",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "famous-siblings-ep1-v2",
+   "date": "2026-12-19"
+  },
+  {
+   "key": "famous-lookalikes-ep4-v2",
+   "date": "2026-12-20"
+  },
+  {
+   "key": "sister-or-lookalike-rooney-v2",
+   "date": "2026-12-21"
+  },
+  {
+   "key": "famous-lookalikes-ep5-v2",
+   "date": "2026-12-22"
+  },
+  {
+   "key": "brother-or-lookalike-joe-v2",
+   "date": "2026-12-23"
+  }
+ ]
+}
