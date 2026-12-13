@@ -9,8 +9,8 @@ rows = spec["rows"]
 best = max(r["score"] for r in rows)
 winners = [i for i, r in enumerate(rows) if r["score"] == best]
 tie = len(winners) > 1
-TIMES = [6.4, 8.4, 10.4]   # score reveals
-WIN, DIM, OUT, END = 11.3, 11.8, 17.6, 18.0
+TIMES = [13.2, 14.8, 16.4]   # score reveals: after the halfway point so YouTube covers show '?'
+WIN, DIM, OUT, END = 17.3, 17.8, 21.6, 22.0
 TOPS = [470, 775, 1080]
 css = open("base.css").read()
 b = ['<!DOCTYPE html><html><head><meta charset="utf-8"><style>', css, '</style></head><body><div class="stage">',
@@ -18,7 +18,7 @@ b = ['<!DOCTYPE html><html><head><meta charset="utf-8"><style>', css, '</style><
      f'<div class="main" style="animation:out .4s ease-in {OUT}s both">',
      f'<div class="title">{spec["title1"]}<br><span>{spec["title2"]}</span></div>',
      '<div class="pick" style="animation:pop .45s cubic-bezier(.2,1.4,.4,1) 0.9s both">Pick 1, 2 or 3</div>',
-     f'<div class="bar" style="animation:vis .2s 1.1s both,gone .2s {TIMES[0]-0.3:.2f}s forwards"><i style="animation:shrink 5s linear 1.2s both"></i></div>']
+     f'<div class="bar" style="animation:vis .2s 1.1s both,gone .2s {TIMES[0]-0.3:.2f}s forwards"><i style="animation:shrink 11.6s linear 1.2s both"></i></div>']
 for i, (r, top, t) in enumerate(zip(rows, TOPS, TIMES)):
     win = i in winners
     dim = "" if win else f"animation:dim .5s ease-out {DIM}s forwards"

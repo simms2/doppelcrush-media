@@ -6,8 +6,8 @@
 html,body{width:1080px;height:1920px;overflow:hidden;background:#140726}
 .stage{position:absolute;inset:0;background:#140726;overflow:hidden}
 .blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55}
-.b1{width:760px;height:760px;background:#7c1d9e;left:-260px;top:120px;animation:drift 22.5s linear both}
-.b2{width:700px;height:700px;background:#c0186f;right:-240px;top:1050px;animation:drift2 22.5s linear both}
+.b1{width:760px;height:760px;background:#7c1d9e;left:-260px;top:120px;animation:drift 26.5s linear both}
+.b2{width:700px;height:700px;background:#c0186f;right:-240px;top:1050px;animation:drift2 26.5s linear both}
 @keyframes drift{from{transform:translate(0,0)}to{transform:translate(160px,240px)}}
 @keyframes drift2{from{transform:translate(0,0)}to{transform:translate(-180px,-200px)}}
 @keyframes pop{from{opacity:0;transform:translateY(30px) scale(.9)}to{opacity:1;transform:none}}
